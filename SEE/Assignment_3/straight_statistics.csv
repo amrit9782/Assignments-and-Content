@@ -1,0 +1,4 @@
+Direction,Random Variable,Mean,Variance,Accuracy,Test stat,P Value,Null Hypothesis
+Straight,X,47.89,0.5403999999999998,47.89,5.0,0.8343082601934075,Suggest to Accept
+Straight,Y,-0.2125,0.24396875,-0.2125,9.0,0.43727418891386693,Suggest to Accept
+Straight,Theta,-0.253,0.351371,-0.253,8.0,0.5341462169096916,Suggest to Accept
