@@ -13,7 +13,7 @@ objp[:,:2] = np.mgrid[0:9,0:7].T.reshape(-1,2)
 objpoints = [] # 3d point in real world space
 imgpoints = [] # 2d points in image plane.
  
-images = glob.glob('./images/*.jpg')
+images = glob.glob('Assignment_4/images/*.jpg')
  
 i = 1
 for fname in images:
@@ -53,7 +53,7 @@ print("tvecs : \n")
 print(tvecs)
 
 
-img = cv.imread('./images/WIN_20251107_11_32_56_Pro.jpg')
+img = cv.imread('Assignment_4/images/WIN_20251107_11_33_15_Pro.jpg')
 h,  w = img.shape[:2]
 newcameramtx, roi = cv.getOptimalNewCameraMatrix(mtx, dist, (w,h), 1, (w,h))
 
@@ -66,7 +66,7 @@ dst = cv.undistort(img, mtx, dist, None, newcameramtx)
 # crop the image
 x, y, w, h = roi
 dst = dst[y:y+h, x:x+w]
-cv.imwrite('./final_cv_imgs/calibresult.png', dst)
+cv.imwrite('Assignment_4/final_cv_imgs/calibresult.png', dst)
 
 # undistort
 mapx, mapy = cv.initUndistortRectifyMap(mtx, dist, None, newcameramtx, (w,h), 5)
@@ -75,7 +75,7 @@ dst = cv.remap(img, mapx, mapy, cv.INTER_LINEAR)
 # crop the image
 x, y, w, h = roi
 dst = dst[y:y+h, x:x+w]
-cv.imwrite('./final_cv_imgs/calibresult.png', dst)
+cv.imwrite('Assignment_4/final_cv_imgs/calibresult.png', dst)
 
 
 

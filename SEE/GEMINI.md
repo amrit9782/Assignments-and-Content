@@ -8,6 +8,10 @@ The experiment involves both collecting data from the robot's internal motor enc
 # Key Files
 
 - **`Assignment_3/Assignment_3.ipynb`**: The main Jupyter Notebook for data analysis. It includes outlier detection, Gaussian fitting, PCA for uncertainty ellipses, and statistical tests.
+    - **Outlier Removal**: Implements Chebyshev's inequality to identify and remove outliers from the manual measurement data.
+    - **Gaussian Fitting**: Fits a Gaussian distribution to the cleaned data for each motion (Left, Straight, Right) to determine the mean and standard deviation of the final poses.
+    - **Uncertainty Ellipses**: Uses Principal Component Analysis (PCA) to compute and visualize 2-sigma uncertainty ellipses, representing the covariance of the robot's final position.
+    - **Statistical Analysis**: Performs a chi-square test to evaluate the goodness of fit of the data to the expected distributions and summarizes the findings in statistical tables.
 - **`report_2.ipynb`**: A Jupyter Notebook report summarizing the experimental setup, methodology, and key findings from the manual motion observation.
 - **`EV3_Control (1).py`**: The MicroPython script used to control the LEGO EV3 robot. It defines the robot's movements and logs encoder data.
 - **`data/`**: This directory contains the raw and processed data from the experiments, including manual readings and robot path data from different groups.
