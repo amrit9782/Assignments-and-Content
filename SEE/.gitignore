@@ -1,3 +1,28 @@
 .venv/
 .idea/
-__pycache__
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# MacOS
+.DS_Store
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
